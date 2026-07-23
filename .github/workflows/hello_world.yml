@@ -1,0 +1,21 @@
+# using "name" we can give name to our github action workflow
+name: "Hello world workflow"
+
+# using "on" we can register events, and on that event this workflow will run, for here, when there is a push
+# from main and production branch this will run this workflow
+
+on:
+  push:
+    branches:
+      - main
+      - production
+
+# under "jobs" key we can write the tasks/jobs we want to execute
+jobs:
+  hello_world: # we are giving the name of the job "hello world"
+    # "runs-on is a pre-defined key, here we write the type of env of the machine where this workflow will run"
+    runs-on: ubuntu-latest
+    # steps is an list of steps/actions. under the "steps" we can write multiple steps or actions which are run one after another
+    steps:
+      - name: "print hello world"
+        run: echo "hello world"

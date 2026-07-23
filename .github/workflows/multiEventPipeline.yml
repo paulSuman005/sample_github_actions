@@ -1,0 +1,15 @@
+name: "Multi Event Pipeline/Workflow" # Name of the pipeline
+
+on:
+    push: # Event: Whenever a push is made to the repository on the master or test branch
+        branches:
+            - master
+            - test
+
+
+jobs:
+    on-push: # Job name
+        runs-on: ubuntu-latest # runner env 
+        steps: # steps to be excuted in the job
+            - name: "Running on master push"   # step 1
+              run: echo "Running on master push"

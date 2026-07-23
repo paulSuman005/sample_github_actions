@@ -19,3 +19,6 @@ jobs:
     steps:
       - name: "print hello world"
         run: echo "hello world"
+      
+      - name: "Print current date"
+        run: date

@@ -1,0 +1,20 @@
+name: "Test Pre-defined action"
+
+on:
+    push:
+        branches:
+            - node
+
+
+jobs:
+    build-and-test:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: "Setup Node Js"
+              uses: actions/setup-node@v7 # for running pre-defined actions we use "use" keyword instead of run
+              with:
+                node-version: '21' # and using with we can pass input to the action
+
+            - name: "Check node version"
+              run: node --version

@@ -8,7 +8,7 @@ on:
     pull_request: # Event: Whenever a pull request is made to this repository
         branches: 
             - main
-    workflow_dispatch: # this gives us a option in ui to run a job manually
+    workflow_dispatch: # this gives us a option in ui(github)  to run a job manually
 
 
 jobs:
